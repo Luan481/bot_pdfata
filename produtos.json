@@ -1,0 +1,869 @@
+{
+  "ata": {
+    "orgao": "EXÉRCITO - COMANDO MILITAR DO OESTE (MS) – PE 60/2026",
+    "validade": "18/11/2027",
+    "integrador": "AVANT",
+    "link_ata": "https://pncp.gov.br/app/editais/00394452000103/2026/015998"
+  },
+  "produtos": [
+    {
+      "item": 1,
+      "marca": "Intelbras",
+      "modelo": "DEFENSE IA 4.0",
+      "titulo": "SOFTWARE DE GESTÃO DE SEGURANÇA (VMS)",
+      "especificacoes": [
+        "Licença base de vídeo",
+        "Licença permanente",
+        "Capacitação para até 5 pessoas",
+        "Garantia: 12 meses"
+      ],
+      "inclusos": [],
+      "quantidade": "1",
+      "valor_unitario": "R$ 12.900,00",
+      "valor_total": "R$ 12.900,00",
+      "url_produto": "https://www.intelbras.com/pt-br/software-profissional-de-videomonitoramento-defense-ia-40",
+      "url_datasheet": "https://backend.intelbras.com/sites/default/files/2026-11/Ficha%20T%C3%A9cnica%20-%20Defense%20IA%204.0.pdf",
+      "imagem": "imagens\\item_01.png"
+    },
+    {
+      "item": 2,
+      "marca": "Intelbras",
+      "modelo": "DEFENSE IA 4.0",
+      "titulo": "SOFTWARE DE GESTÃO DE SEGURANÇA (VMS)",
+      "especificacoes": [
+        "Licença base de controle de acesso",
+        "Licença permanente",
+        "Garantia: 12 meses"
+      ],
+      "inclusos": [],
+      "quantidade": "1",
+      "valor_unitario": "R$ 8.500,00",
+      "valor_total": "R$ 8.500,00",
+      "url_produto": "https://www.intelbras.com/pt-br/software-profissional-de-videomonitoramento-defense-ia-40",
+      "url_datasheet": "https://backend.intelbras.com/sites/default/files/2026-11/Ficha%20T%C3%A9cnica%20-%20Defense%20IA%204.0.pdf",
+      "imagem": "imagens\\item_02.png"
+    },
+    {
+      "item": 3,
+      "marca": "Intelbras",
+      "modelo": "DEFENSE IA 4.0",
+      "titulo": "SOFTWARE DE GESTÃO DE SEGURANÇA (VMS)",
+      "especificacoes": [
+        "Licença base de central de alarme",
+        "Licença permanente",
+        "Garantia: 12 meses"
+      ],
+      "inclusos": [],
+      "quantidade": "1",
+      "valor_unitario": "R$ 11.500,00",
+      "valor_total": "R$ 11.500,00",
+      "url_produto": "https://www.intelbras.com/pt-br/software-profissional-de-videomonitoramento-defense-ia-40",
+      "url_datasheet": "https://backend.intelbras.com/sites/default/files/2026-11/Ficha%20T%C3%A9cnica%20-%20Defense%20IA%204.0.pdf",
+      "imagem": "imagens\\item_03.png"
+    },
+    {
+      "item": 4,
+      "marca": "Intelbras",
+      "modelo": "DEFENSE IA 4.0",
+      "titulo": "LICENÇA DE CONEXÃO DE CÂMERA",
+      "especificacoes": [
+        "1 câmera IP / Canal de Vídeo",
+        "Licença permanente",
+        "Garantia: 12 meses"
+      ],
+      "inclusos": [],
+      "quantidade": "160",
+      "valor_unitario": "R$ 1.250,00",
+      "valor_total": "R$ 200.000,00",
+      "url_produto": "https://www.intelbras.com/pt-br/software-profissional-de-videomonitoramento-defense-ia-40",
+      "url_datasheet": "https://backend.intelbras.com/sites/default/files/2026-11/Ficha%20T%C3%A9cnica%20-%20Defense%20IA%204.0.pdf",
+      "imagem": "imagens\\item_04.png"
+    },
+    {
+      "item": 5,
+      "marca": "Intelbras",
+      "modelo": "DEFENSE IA 4.0",
+      "titulo": "LICENÇA DE CONEXÃO DE CONTROLE DE ACESSO",
+      "especificacoes": [
+        "1 porta de controle de acesso",
+        "Licença permanente",
+        "Garantia: 12 meses"
+      ],
+      "inclusos": [],
+      "quantidade": "15",
+      "valor_unitario": "R$ 830,00",
+      "valor_total": "R$ 12.450,00",
+      "url_produto": "https://www.intelbras.com/pt-br/software-profissional-de-videomonitoramento-defense-ia-40",
+      "url_datasheet": "https://backend.intelbras.com/sites/default/files/2026-11/Ficha%20T%C3%A9cnica%20-%20Defense%20IA%204.0.pdf",
+      "imagem": "imagens\\item_05.png"
+    },
+    {
+      "item": 6,
+      "marca": "Intelbras",
+      "modelo": "DEFENSE IA 4.0",
+      "titulo": "LICENÇA DE CONEXÃO DE CENTRAL DE ALARME",
+      "especificacoes": [
+        "1 painel/central de alarme",
+        "Licença permanente",
+        "Garantia: 12 meses"
+      ],
+      "inclusos": [],
+      "quantidade": "16",
+      "valor_unitario": "R$ 1.400,00",
+      "valor_total": "R$ 22.400,00",
+      "url_produto": "https://www.intelbras.com/pt-br/software-profissional-de-videomonitoramento-defense-ia-40",
+      "url_datasheet": "https://backend.intelbras.com/sites/default/files/2026-11/Ficha%20T%C3%A9cnica%20-%20Defense%20IA%204.0.pdf",
+      "imagem": "imagens\\item_06.png"
+    },
+    {
+      "item": 7,
+      "marca": "Intelbras",
+      "modelo": "VIP 3230 D SC IA",
+      "titulo": "CÂMERA IP DOME SÉRIE 3000 SUPER COLOR COM IA",
+      "especificacoes": [
+        "Resolução 2MP",
+        "Tecnologia Super Color",
+        "Inteligência Artificial Embarcada Detecção de Humanos e Veículos",
+        "Inteligência Perimetral",
+        "Entrada e Suporte Para Cartão Micro – SD.",
+        "Garantia: 12 meses"
+      ],
+      "inclusos": [],
+      "quantidade": "24",
+      "valor_unitario": "R$ 1.130,00",
+      "valor_total": "R$ 27.120,00",
+      "url_produto": "https://www.intelbras.com/pt-br/camera-dome-com-tecnologia-super-color-vip-3230-d-sc-ia",
+      "url_datasheet": "https://backend.intelbras.com/sites/default/files/2025-11/Datasheet%20VIP%203230%20BD%20SC%20%20IA_3.pdf",
+      "imagem": "imagens\\item_07.png"
+    },
+    {
+      "item": 8,
+      "marca": "Intelbras",
+      "modelo": "VIP 3230 SC IA",
+      "titulo": "CÂMERA IP BULLET SUPER COLOR COM IA",
+      "especificacoes": [
+        "Resolução 2MP",
+        "Tecnologia Super Color",
+        "Inteligência Artificial Embarcada Detecção de Humanos e Veículos",
+        "Inteligência Perimetral",
+        "Entrada para Cartão Micro – SD.",
+        "Garantia: 12 meses"
+      ],
+      "inclusos": [],
+      "quantidade": "24",
+      "valor_unitario": "R$ 1.130,00",
+      "valor_total": "R$ 27.120,00",
+      "url_produto": "https://www.intelbras.com/pt-br/camera-bullet-com-tecnologia-super-color-vip-3230-sc-ia",
+      "url_datasheet": "https://backend.intelbras.com/sites/default/files/2025-11/Datasheet%20VIP%203230%20BD%20SC%20%20IA_3.pdf",
+      "imagem": "imagens\\item_08.png"
+    },
+    {
+      "item": 9,
+      "marca": "Intelbras",
+      "modelo": "VIP 7550 D Z IA FT",
+      "titulo": "CÂMERA IP DOME COM INTELIGÊNCIA ARTIFICIAL",
+      "especificacoes": [
+        "Resolução 5MP",
+        "Inteligência Artificial Embarcada Detecção de Face com Metadados",
+        "Busca de Vide Inteligente",
+        "Contagem de Pessoas",
+        "Lente Varifocal Motorizado.",
+        "Garantia: 12 meses"
+      ],
+      "inclusos": [],
+      "quantidade": "36",
+      "valor_unitario": "R$ 5.790,00",
+      "valor_total": "R$ 208.440,00",
+      "url_produto": "https://www.intelbras.com/pt-br/camera-dome-com-inteligencia-artificial-vip-7550-d-z-ia-ft",
+      "url_datasheet": "https://backend.intelbras.com/sites/default/files/2024-02/Datasheet%207550%20BD%20Z%20IA%20%20FT%20%28Vers%C3%A3o%206.1%29_0.pdf",
+      "imagem": "imagens\\item_09.png"
+    },
+    {
+      "item": 10,
+      "marca": "Intelbras",
+      "modelo": "VIP 7550 Z IA FT",
+      "titulo": "CÂMERA IP BULLET COM INTELIGÊNCIA ARTIFICIAL",
+      "especificacoes": [
+        "Resolução 5MP",
+        "Inteligência Artificial Embarcada Detecção de Face com Metadados",
+        "Busca de Vide Inteligente",
+        "Contagem de Pessoas",
+        "Lente Varifocal Motorizado.",
+        "Garantia: 12 meses"
+      ],
+      "inclusos": [],
+      "quantidade": "36",
+      "valor_unitario": "R$ 5.790,00",
+      "valor_total": "R$ 208.440,00",
+      "url_produto": "https://www.intelbras.com/pt-br/camera-bullet-com-inteligencia-artificial-vip-7550-z-ia-ft",
+      "url_datasheet": "https://backend.intelbras.com/sites/default/files/2024-02/Datasheet%207550%20BD%20Z%20IA%20%20FT%20%28Vers%C3%A3o%206.1%29_0.pdf",
+      "imagem": "imagens\\item_10.png"
+    },
+    {
+      "item": 11,
+      "marca": "Intelbras",
+      "modelo": "VIP 7245 SD IR IA FT",
+      "titulo": "CÂMERA IP SPEED DOME IA",
+      "especificacoes": [
+        "Resolução 2MP, Inteligência Artificial Embarcada com detecção de face, Autotracking",
+        "Alcance de infravermelho 250m",
+        "Tecnologia Starlight",
+        "Zoom óptico de 45X.",
+        "Garantia: 12 meses"
+      ],
+      "inclusos": [],
+      "quantidade": "16",
+      "valor_unitario": "R$ 22.000,00",
+      "valor_total": "R$ 352.000,00",
+      "url_produto": "https://www.intelbras.com/pt-br/camera-ip-speed-dome-com-45x-de-zoom-optico-vip-7245-sd-ir-ia-ft",
+      "url_datasheet": null,
+      "imagem": "imagens\\item_11.png"
+    },
+    {
+      "item": 12,
+      "marca": "Intelbras",
+      "modelo": "VIP 5203 T FT",
+      "titulo": "CÂMERA TÉRMICA COM INTELIGÊNCIA ARTIFICIAL",
+      "especificacoes": [
+        "Resolução 4MP",
+        "Detecção de Fogo e Alarme",
+        "Entrada e Saída de Alarme",
+        "Analise Inteligente de Video.",
+        "Garantia: 12 meses"
+      ],
+      "inclusos": [],
+      "quantidade": "24",
+      "valor_unitario": "R$ 10.700,00",
+      "valor_total": "R$ 256.800,00",
+      "url_produto": "https://www.intelbras.com/pt-br/camera-termica-com-inteligencia-artificial-vip-5203-t-ft",
+      "url_datasheet": "https://backend.intelbras.com/sites/default/files/2024-09/datasheet-vip-5203-t-ft-pt.pdf",
+      "imagem": "imagens\\item_12.png"
+    },
+    {
+      "item": 13,
+      "marca": "Intelbras",
+      "modelo": "VTN 9000 FT",
+      "titulo": "MESA DE CONTROLE IP",
+      "especificacoes": [
+        "Mesa Para Controle de Câmeras Speed Dome",
+        "Compatível Com Item 11",
+        "Suporta Resolução 4K",
+        "Suporta até 2000 Speed Domes.",
+        "Garantia: 12 meses"
+      ],
+      "inclusos": [],
+      "quantidade": "2",
+      "valor_unitario": "R$ 26.900,00",
+      "valor_total": "R$ 53.800,00",
+      "url_produto": "https://www.intelbras.com/pt-br/mesa-de-controle-ip-vtn-9000-ft",
+      "url_datasheet": "https://backend.intelbras.com/sites/default/files/2022-08/Datasheet%20-%20VTN%209000%20FT.pdf",
+      "imagem": "imagens\\item_13.png"
+    },
+    {
+      "item": 14,
+      "marca": "Intelbras",
+      "modelo": "VIP 5460 LPR IA",
+      "titulo": "CÂMERA IP SÉRIE 5000 COM LEITURA AUTOMÁTICA DE PLACAS (LPR)",
+      "especificacoes": [
+        "Resolução 4MP",
+        "Identifica Cor/Marca de Veiculos",
+        "Entrada e Saída de Alarme",
+        "Geração de Relatórios e Alertas",
+        "Gestão de Acesso Para Liberação e Bloqueio de Veículos",
+        "Garantia: 12 meses"
+      ],
+      "inclusos": [],
+      "quantidade": "2",
+      "valor_unitario": "R$ 7.500,00",
+      "valor_total": "R$ 15.000,00",
+      "url_produto": "https://www.intelbras.com/pt-br/camera-ip-com-leitura-automatica-de-placas-vip-5460-lpr-ia",
+      "url_datasheet": "https://backend.intelbras.com/sites/default/files/2026-01/Datasheet%20-%20VIP%205460%20LPR%20IA%20-%20V16.pdf",
+      "imagem": "imagens\\item_14.png"
+    },
+    {
+      "item": 15,
+      "marca": "Intelbras",
+      "modelo": "INVD 7232 PE FT",
+      "titulo": "GRAVADOR IP (NVR) 32 CANAIS",
+      "especificacoes": [
+        "Suporta Câmeras de Até 32MP",
+        "Reconhecimento Facial",
+        "Compatível Com a Função InSearch",
+        "Busca Forense",
+        "Capacidade Para 04 HD’s.",
+        "Garantia: 12 meses"
+      ],
+      "inclusos": [],
+      "quantidade": "2",
+      "valor_unitario": "R$ 26.000,00",
+      "valor_total": "R$ 52.000,00",
+      "url_produto": "https://www.intelbras.com/pt-br/gravador-ip-de-32-canais-invd-7232-pe-ft",
+      "url_datasheet": "https://backend.intelbras.com/sites/default/files/2025-12/datasheet-invd-7232-pe-ft-pt.pdf",
+      "imagem": "imagens\\item_15.png"
+    },
+    {
+      "item": 16,
+      "marca": "Intelbras",
+      "modelo": "SVS 7136 R FT",
+      "titulo": "STORAGE DE VÍDEO",
+      "especificacoes": [
+        "Suporte Até 320 Câmeras IP",
+        "Suporta Até 36 HD’s SATA, Hot-Swap",
+        "Suporte Cluster N + M",
+        "Fonte de Alimentação Redundante",
+        "Integração Com Defense IA 4.0",
+        "Garantia: 36 meses"
+      ],
+      "inclusos": [],
+      "quantidade": "1",
+      "valor_unitario": "R$ 207.000,00",
+      "valor_total": "R$ 207.000,00",
+      "url_produto": "https://www.intelbras.com/pt-br/storage-de-video-para-ate-36-hds-svs-7136-r-ft",
+      "url_datasheet": "https://backend.intelbras.com/sites/default/files/2025-01/Datasheet%20-%20SVS7136%20R%20FT.pdf",
+      "imagem": "imagens\\item_16.png"
+    },
+    {
+      "item": 17,
+      "marca": "Intelbras",
+      "modelo": "iNVD 7164 FT",
+      "titulo": "GRAVADOR IP (NVR) 64 CANAIS",
+      "especificacoes": [
+        "Suporta Câmeras de Até 32MP",
+        "Reconhecimento Facial",
+        "Compatível Com a Função InSearch",
+        "Busca Forense",
+        "Capacidade Para 08 HD’s.",
+        "Garantia: 12 meses"
+      ],
+      "inclusos": [],
+      "quantidade": "2",
+      "valor_unitario": "R$ 37.700,00",
+      "valor_total": "R$ 75.400,00",
+      "url_produto": "https://www.intelbras.com/pt-br/gravador-digital-de-video-em-rede-de-64-canais-invd-7164-ft",
+      "url_datasheet": "https://backend.intelbras.com/sites/default/files/2026-04/Datasheet%20-%20iNVD%207164%20FT.pdf",
+      "imagem": "imagens\\item_17.png"
+    },
+    {
+      "item": 18,
+      "marca": "Intelbras",
+      "modelo": "HD 10 TB – WD102PURP",
+      "titulo": "DISCO RÍGIDO PARA CFTV",
+      "especificacoes": [
+        "Disco Rígido Especial Para Vídeo Monitoramento",
+        "Operação 24 Horas Por Dia e 7 Dias Por Semana",
+        "Tecnologia S.M.A.R.T",
+        "Tamanho Físico 3,5 Polegadas.",
+        "Garantia: 36 meses"
+      ],
+      "inclusos": [],
+      "quantidade": "10",
+      "valor_unitario": "R$ 7.000,00",
+      "valor_total": "R$ 70.000,00",
+      "url_produto": "https://www.intelbras.com/pt-br/hds-wd-purpletm-pro-cftv",
+      "url_datasheet": "https://backend.intelbras.com/sites/default/files/2025-07/Datasheet%20-%20HDs%20WD%20Purple%20PRO%20final.pdf",
+      "imagem": "imagens\\item_18.png"
+    },
+    {
+      "item": 19,
+      "marca": "Intelbras",
+      "modelo": "DWL 7812 G2",
+      "titulo": "DECODIFICADOR PARA VIDEOWALL - 12 TELAS",
+      "especificacoes": [
+        "Exibe Vídeo Ultra HD de 4K a 60 Fps",
+        "Decodifica Vídeos Para Vários Padrões de Decodificação De Fluxo de Vídeo",
+        "Gerencia até 12 Telas",
+        "Garantia: 12 meses"
+      ],
+      "inclusos": [
+        "Cabo HDMI CHF 2010"
+      ],
+      "quantidade": "2",
+      "valor_unitario": "R$ 98.000,00",
+      "valor_total": "R$ 196.000,00",
+      "url_produto": "https://www.intelbras.com/pt-br/decodificador-para-video-wall-dwl-7812-g2",
+      "url_datasheet": "https://backend.intelbras.com/sites/default/files/2025-06/Datasheet%20DWL%207812%20G2.pdf",
+      "imagem": "imagens\\item_19.png"
+    },
+    {
+      "item": 20,
+      "marca": "Intelbras",
+      "modelo": "DWL 7806",
+      "titulo": "DECODIFICADOR PARA VIDEOWALL – 6 TELAS",
+      "especificacoes": [
+        "Ultra Capacidade de Decoficalçao , Até 32 MP",
+        "Decodifica Vídeos Para Vários Padrões de Decodificação De Fluxo de Vídeo",
+        "Gerencia até 06 Telas",
+        "Garantia: 12 meses"
+      ],
+      "inclusos": [
+        "Cabo HDMI CHF 2010"
+      ],
+      "quantidade": "4",
+      "valor_unitario": "R$ 89.000,00",
+      "valor_total": "R$ 356.000,00",
+      "url_produto": "https://www.intelbras.com/pt-br/decodificador-para-video-wall-dwl-7806",
+      "url_datasheet": "https://backend.intelbras.com/sites/default/files/2022-09/Datasheet%20DWL%207806%20v4.pdf",
+      "imagem": "imagens\\item_20.png"
+    },
+    {
+      "item": 21,
+      "marca": "Intelbras",
+      "modelo": "CAP 3000 INOX",
+      "titulo": "CATRACA COM 2 LEITORES FACIAIS",
+      "especificacoes": [
+        "Catraca em Aço Inox 304",
+        "Mecanismo de Giro de Alta Performance Até 3 Milhões de Ciclos",
+        "0,2 Segundos Para Liberar a Passagem",
+        "Liberação de Emergência",
+        "Garantia: 12 meses"
+      ],
+      "inclusos": [
+        "faciais SS 3532 MF W",
+        "suporte para facial SC 3000"
+      ],
+      "quantidade": "2",
+      "valor_unitario": "R$ 11.000,00",
+      "valor_total": "R$ 22.000,00",
+      "url_produto": "https://www.intelbras.com/pt-br/catraca-cap-3000-com-leitor-facial",
+      "url_datasheet": "https://backend.intelbras.com/sites/default/files/2025-09/CAP%203000%20-%20Facial%20-%20Suporte%20v3.pdf",
+      "imagem": "imagens\\item_21.png"
+    },
+    {
+      "item": 22,
+      "marca": "Intelbras",
+      "modelo": "CAP 3000 PNE",
+      "titulo": "CATRACA PEDESTAL PARA PNE",
+      "especificacoes": [
+        "Catraca em Aço Inox 304",
+        "Mecanismo de Giro de Alta Performance Até 3 Milhões de Ciclos",
+        "0,2 Segundos Para Liberar a Passagem",
+        "Liberação de Emergência",
+        "Garantia: 12 meses"
+      ],
+      "inclusos": [],
+      "quantidade": "2",
+      "valor_unitario": "R$ 19.000,00",
+      "valor_total": "R$ 38.000,00",
+      "url_produto": "https://www.intelbras.com/pt-br/catraca-pedestal-cap-3000-pne",
+      "url_datasheet": "https://backend.intelbras.com/sites/default/files/2023-10/CAP%203000%20PNE_0.pdf",
+      "imagem": "imagens\\item_22.png"
+    },
+    {
+      "item": 23,
+      "marca": "Intelbras",
+      "modelo": "SS 3532 MF W FE",
+      "titulo": "CONTROLADOR DE ACESSO FACIAL",
+      "especificacoes": [
+        "Capacidade Para 10.000 Usuários",
+        "Conexão Via Wi-Fi ou Ehternet",
+        "0,2 Segundos Para Liberar a Passagem",
+        "Aprendizado Continuo de Reconhecimento Facial",
+        "Garantia: 12 meses"
+      ],
+      "inclusos": [],
+      "quantidade": "2",
+      "valor_unitario": "R$ 1.500,00",
+      "valor_total": "R$ 3.000,00",
+      "url_produto": "https://www.intelbras.com/pt-br/controlador-de-acesso-facial-ss-3532-mf-w-fe",
+      "url_datasheet": "https://backend.intelbras.com/sites/default/files/2026-05/datasheet-ss-3532-mf-w-fe-pt.pdf",
+      "imagem": "imagens\\item_23.png"
+    },
+    {
+      "item": 24,
+      "marca": "Intelbras",
+      "modelo": "SC 3000 UN",
+      "titulo": "SUPORTE PARA CATRACA DOS CONTROLADORES FACIAIS",
+      "especificacoes": [
+        "Material Em Liga de Alumínio",
+        "Inclinação Ajustável Para Os Controladores Faciais",
+        "Acompanha Kit Para Fixação",
+        "Garantia: 12 meses"
+      ],
+      "inclusos": [],
+      "quantidade": "4",
+      "valor_unitario": "R$ 690,00",
+      "valor_total": "R$ 2.760,00",
+      "url_produto": "https://www.intelbras.com/pt-br/suporte-para-catraca-dos-controladores-faciais-sc-3000-un",
+      "url_datasheet": "https://backend.intelbras.com/sites/default/files/2026-02/Datasheet%20-%20SC%203000%20UN%20v4.pdf",
+      "imagem": "imagens\\item_24.png"
+    },
+    {
+      "item": 25,
+      "marca": "Intelbras",
+      "modelo": "SS 3532 MF W FE",
+      "titulo": "IDENTIFICADOR BIOMÉTRICO (ACESSO FACIAL)",
+      "especificacoes": [
+        "Capacidade Para 10.000 Usuários",
+        "Conexão Via Wi-Fi ou Ehternet",
+        "0,2 Segundos Para Liberar a Passagem",
+        "Aprendizado Continuo de Reconhecimento Facial",
+        "Tecnologia Anti-Fake",
+        "Garantia: 12 meses"
+      ],
+      "inclusos": [],
+      "quantidade": "2",
+      "valor_unitario": "R$ 1.550,00",
+      "valor_total": "R$ 3.100,00",
+      "url_produto": "https://www.intelbras.com/pt-br/controlador-de-acesso-facial-ss-3532-mf-w-fe",
+      "url_datasheet": "https://backend.intelbras.com/sites/default/files/2026-05/datasheet-ss-3532-mf-w-fe-pt.pdf",
+      "imagem": "imagens\\item_25.png"
+    },
+    {
+      "item": 26,
+      "marca": "Intelbras",
+      "modelo": "FA 1220S + XB 1270",
+      "titulo": "FONTE DE ALIMENTAÇÃO ININTERRUPTA",
+      "especificacoes": [
+        "Fonte Para Controladores de Acesso Faciais e Acessórios",
+        "Bateria de 7Ah Para Alimentação Ininterrupta",
+        "Design Adaptável A qualquer Ambiente",
+        "Garantia: 24 meses"
+      ],
+      "inclusos": [
+        "Bateria XB 1270"
+      ],
+      "quantidade": "40",
+      "valor_unitario": "R$ 440,00",
+      "valor_total": "R$ 17.600,00",
+      "url_produto": "https://www.intelbras.com/pt-br/fonte-de-alimentacao-ininterrupta-fa-1220-s-com-bateria",
+      "url_datasheet": "https://backend.intelbras.com/sites/default/files/2022-01/FA1220S%20-%20Datasheet_0.pdf",
+      "imagem": "imagens\\item_26.png"
+    },
+    {
+      "item": 27,
+      "marca": "Intelbras",
+      "modelo": "FE 10300 COM SENSOR",
+      "titulo": "FECHADURA ELETROÍMÃ 300 KGF COM SENSOR",
+      "especificacoes": [
+        "Instalação em Portas de Madeira, Alumínio ou aço",
+        "Sensor Para Sinalização de Porta Aberta",
+        "Tração de 300kgf",
+        "Garantia: 24 meses"
+      ],
+      "inclusos": [],
+      "quantidade": "20",
+      "valor_unitario": "R$ 1.390,00",
+      "valor_total": "R$ 27.800,00",
+      "url_produto": "https://www.intelbras.com/pt-br/fechadura-eletroima-300-kgf-com-sensor-fe-10300",
+      "url_datasheet": "https://backend.intelbras.com/sites/default/files/2025-09/Datasheet%20Fechadura%20FE%2010300%20-%20PORTUGUES.pdf",
+      "imagem": "imagens\\item_27.png"
+    },
+    {
+      "item": 28,
+      "marca": "Intelbras",
+      "modelo": "FE 20150 COM SENSOR + SV 20150",
+      "titulo": "FECHADURA ELETROÍMÃ 150 KGF COM SENSOR",
+      "especificacoes": [
+        "Instalação em Portas de Madeira, Alumínio, Vidro ou Aço",
+        "Sensor Para Sinalização de Porta Aberta",
+        "Tração de 150kgf",
+        "Garantia: 12 meses"
+      ],
+      "inclusos": [
+        "Suporte SV 20150"
+      ],
+      "quantidade": "20",
+      "valor_unitario": "R$ 770,00",
+      "valor_total": "R$ 15.400,00",
+      "url_produto": "https://www.intelbras.com/pt-br/fechadura-eletroima-150-kgf-universal-fe-20150",
+      "url_datasheet": "https://backend.intelbras.com/sites/default/files/2022-12/Datasheet%20FE%2020150.pdf",
+      "imagem": "imagens\\item_28.png"
+    },
+    {
+      "item": 29,
+      "marca": "Intelbras",
+      "modelo": "BT 3000 INOX",
+      "titulo": "ACIONADOR DE SAÍDA INOX DE SOBREPOR",
+      "especificacoes": [
+        "Botão Em Aço Inoxidável",
+        "Instalação Em Paredes de Alvenaria, Gesso ou Madeira",
+        "Portas Com Controlador Para Liberação da Saída.",
+        "Garantia: 12 meses"
+      ],
+      "inclusos": [],
+      "quantidade": "20",
+      "valor_unitario": "R$ 165,00",
+      "valor_total": "R$ 3.300,00",
+      "url_produto": "https://www.intelbras.com/pt-br/acionador-de-saida-inox-sobrepor-bt-3000-in",
+      "url_datasheet": "https://backend.intelbras.com/sites/default/files/2019-03/Datasheet-BT-3000-IN.pdf",
+      "imagem": "imagens\\item_29.png"
+    },
+    {
+      "item": 30,
+      "marca": "Intelbras",
+      "modelo": "BT 5000 INOX",
+      "titulo": "ACIONADOR DE ABERTURA INOX DE EMBUTIR",
+      "especificacoes": [
+        "Moldura Em Aço Inoxidável",
+        "Instalação Embutida Em Paredes (Alvenaria ou Madeira)",
+        "Caixas 4x2",
+        "Portas Com Controlador Para Liberação da Saída.",
+        "Garantia: 12 meses"
+      ],
+      "inclusos": [],
+      "quantidade": "20",
+      "valor_unitario": "R$ 165,00",
+      "valor_total": "R$ 3.300,00",
+      "url_produto": "https://www.intelbras.com/pt-br/acionador-abertura-inox-embutir-42-bt-5000-in",
+      "url_datasheet": "https://backend.intelbras.com/sites/default/files/2023-01/Datasheet%20BT%205000%20IN.pdf",
+      "imagem": "imagens\\item_30.png"
+    },
+    {
+      "item": 31,
+      "marca": "Intelbras",
+      "modelo": "TH 2000 MF",
+      "titulo": "CARTÃO DE PROXIMIDADE RFID 13,56 MHz",
+      "especificacoes": [
+        "Cartões RFID Resistentes, Flexíveis Com ótima Performance de Leitura",
+        "Permitem Impressão nos Dois Lados",
+        "Frequência 13,56 MHZ Mifare",
+        "Garantia: 12 meses"
+      ],
+      "inclusos": [],
+      "quantidade": "1000",
+      "valor_unitario": "R$ 14,48",
+      "valor_total": "R$ 14.480,00",
+      "url_produto": "https://www.intelbras.com/pt-br/cartao-de-proximidade-rfid-1356-mhz-th-2000-mf",
+      "url_datasheet": "https://backend.intelbras.com/sites/default/files/integration/datasheet-th-2000-e-th-2000-mf.pdf",
+      "imagem": "imagens\\item_31.png"
+    },
+    {
+      "item": 32,
+      "marca": "Intelbras",
+      "modelo": "PD 300",
+      "titulo": "AUTOMATIZADOR DE PORTA DESLIZANTE",
+      "especificacoes": [
+        "Permite Abrir e Fechar Portas Com Facilidade",
+        "Fácil de Instalar, Sem Alterar a Estrutura da Porta",
+        "Compatível Com Controle Remoto",
+        "Garantia: 12 meses"
+      ],
+      "inclusos": [],
+      "quantidade": "40",
+      "valor_unitario": "R$ 5.000,00",
+      "valor_total": "R$ 200.000,00",
+      "url_produto": "https://www.intelbras.com/pt-br/automatizador-de-porta-deslizante-pd-300",
+      "url_datasheet": "https://backend.intelbras.com/sites/default/files/2022-05/datasheet-pd-300-pt.pdf",
+      "imagem": "imagens\\item_32.png"
+    },
+    {
+      "item": 33,
+      "marca": "Intelbras",
+      "modelo": "MH 104 A",
+      "titulo": "MOLA AÉREA PARA PORTAS",
+      "especificacoes": [
+        "Mola Hidráulica Aérea",
+        "Para Portas/Portões de Madeira ou Metal",
+        "Fabricada em Alumínio Suporta Até 85Kg",
+        "Garantia: 12 meses"
+      ],
+      "inclusos": [],
+      "quantidade": "20",
+      "valor_unitario": "R$ 390,00",
+      "valor_total": "R$ 7.800,00",
+      "url_produto": "https://www.intelbras.com/pt-br/mola-aerea-para-portas-mh-104-a",
+      "url_datasheet": "https://backend.intelbras.com/sites/default/files/2025-08/Datasheet%20MH%20104%20A.pdf",
+      "imagem": "imagens\\item_33.png"
+    },
+    {
+      "item": 34,
+      "marca": "Intelbras",
+      "modelo": "AF 3000 + BRAÇO TELESCÓPICO 3 M",
+      "titulo": "CANCELA AUTOMÁTICA PARA FLUXO INTENSO",
+      "especificacoes": [
+        "Motor Brushless e Acionamento Rápido",
+        "Ideal Para Demanda de Alto Fluxo Veicular",
+        "Protetor de Surto integrado",
+        "Sistema Anti-Colisão",
+        "Braço telescópico de 3 metros",
+        "Garantia: 12 meses"
+      ],
+      "inclusos": [],
+      "quantidade": "6",
+      "valor_unitario": "R$ 9.900,00",
+      "valor_total": "R$ 59.400,00",
+      "url_produto": "https://www.intelbras.com/pt-br/cancela-automatica-para-fluxo-intenso-af-3000",
+      "url_datasheet": "https://backend.intelbras.com/sites/default/files/2025-12/Datasheet%20Cancela%20AF%203000%20-%20Licita%C3%A7%C3%A3o%20-%20V2%202.pdf",
+      "imagem": "imagens\\item_34.png"
+    },
+    {
+      "item": 35,
+      "marca": "Intelbras",
+      "modelo": "CT 3000 2PB",
+      "titulo": "CONTROLADORA DE ACESSO PARA ATÉ 2 PORTAS",
+      "especificacoes": [
+        "Gerencia a Entrada e Saída de Até 02 Portas",
+        "Armazena Até 100.00 Usuários e 3 Mil Biometrias",
+        "Gerenciamento Via Software Incontrol Web Ou Defense IA",
+        "Garantia: 12 meses"
+      ],
+      "inclusos": [],
+      "quantidade": "10",
+      "valor_unitario": "R$ 2.180,00",
+      "valor_total": "R$ 21.800,00",
+      "url_produto": "https://www.intelbras.com/pt-br/controladora-de-acesso-para-ate-2-portas-ct-3000-2pb",
+      "url_datasheet": "https://backend.intelbras.com/sites/default/files/2024-08/datasheet-CT3000%20%28s%C3%A9ries%29%20V.5.pdf",
+      "imagem": "imagens\\item_35.png"
+    },
+    {
+      "item": 36,
+      "marca": "Intelbras",
+      "modelo": "LE 130 MF",
+      "titulo": "LEITOR DE CARTÃO RFID 13,56 MHz",
+      "especificacoes": [
+        "Leitor de Cartão RFID",
+        "Compatível Com Item 35",
+        "Gabinete Plástico de Alta Resistência",
+        "Grau de Proteção IP66 Instalação Interna e Externa",
+        "Garantia: 12 meses"
+      ],
+      "inclusos": [],
+      "quantidade": "10",
+      "valor_unitario": "R$ 630,00",
+      "valor_total": "R$ 6.300,00",
+      "url_produto": "https://www.intelbras.com/pt-br/leitor-de-cartao-rfid-1356-mhz-le-130-mf",
+      "url_datasheet": "https://backend.intelbras.com/sites/default/files/2024-10/datasheet%20LE%20130%20MF_0.pdf",
+      "imagem": "imagens\\item_36.png"
+    },
+    {
+      "item": 37,
+      "marca": "Intelbras",
+      "modelo": "SS 5542 MF W",
+      "titulo": "CONTROLADOR DE ACESSO FACIAL COM BIOMETRIA DIGITAL",
+      "especificacoes": [
+        "Capacidade Para 20.000 Usuários",
+        "Conexão Via Wi-Fi ou Ehternet",
+        "0,2 Segundos Para Liberar a Passagem",
+        "Tecnologia Anti-Fake",
+        "Garantia: 12 meses"
+      ],
+      "inclusos": [],
+      "quantidade": "1",
+      "valor_unitario": "R$ 5.300,00",
+      "valor_total": "R$ 5.300,00",
+      "url_produto": "https://www.intelbras.com/pt-br/controlador-de-acesso-facial-com-biometria-digital-ss-5542-mf-w",
+      "url_datasheet": "https://backend.intelbras.com/sites/default/files/2024-08/Datasheet%20SS%205542%20MF%20W_V7.pdf",
+      "imagem": "imagens\\item_37.png"
+    },
+    {
+      "item": 38,
+      "marca": "Intelbras",
+      "modelo": "FS 1010",
+      "titulo": "FECHADURA SOLENOIDE DE EMBUTIR",
+      "especificacoes": [
+        "Fechadura Em Aço Inox",
+        "Resistência de 1.200 kgf",
+        "Pode Ser Embutida Em Paredes de Alvenaria e Madeira",
+        "Garantia: 12 meses"
+      ],
+      "inclusos": [],
+      "quantidade": "40",
+      "valor_unitario": "R$ 1.830,00",
+      "valor_total": "R$ 73.200,00",
+      "url_produto": "https://www.intelbras.com/pt-br/fechadura-solenoide-de-embutir-fs-1010",
+      "url_datasheet": "https://backend.intelbras.com/sites/default/files/2024-08/Datasheet%20FS1010.pdf",
+      "imagem": "imagens\\item_38.png"
+    },
+    {
+      "item": 39,
+      "marca": "Intelbras",
+      "modelo": "AMT 4010 SMART + XEG 4010 4G + XB 1270 + XAR 4000 SMART",
+      "titulo": "CENTRAL DE ALARME MONITORADA COM ATÉ 64 ZONAS",
+      "especificacoes": [
+        "Suporte a 2 Chips (Cartões SIM) de Celular",
+        "Programação Remota Via Placa fax/Modem, Ethernet e GPRS",
+        "Até 64 Zonas Com Fio e 128 Dispositivos Sem Fio",
+        "Garantia: 12 meses"
+      ],
+      "inclusos": [
+        "Módulo 4G/Ethernet XEG 4010",
+        "Bateria XB 1270",
+        "Receptor XAR 4000 SMART"
+      ],
+      "quantidade": "16",
+      "valor_unitario": "R$ 1.590,00",
+      "valor_total": "R$ 25.440,00",
+      "url_produto": "https://www.intelbras.com/pt-br/central-de-alarme-monitorada-com-ate-64-zonas-amt-4010-smart",
+      "url_datasheet": "https://backend.intelbras.com/sites/default/files/2024-12/Datasheet%20-%20AMT%204010%20SMART-%2016.12%201.pdf",
+      "imagem": "imagens\\item_39.png"
+    },
+    {
+      "item": 40,
+      "marca": "Intelbras",
+      "modelo": "IVP 5311 MW PET",
+      "titulo": "SENSOR DE MOVIMENTO INFRAVERMELHO PASSIVO COM TRIPLA TECNOLOGIA",
+      "especificacoes": [
+        "Detecção Através do Deslocamento de Massa e Variação de Calor",
+        "Ambientes Semiabertos",
+        "Tecnologia Anticamuflagem",
+        "Alta Imunidade RFI/EMI",
+        "Garantia: 12 meses"
+      ],
+      "inclusos": [],
+      "quantidade": "100",
+      "valor_unitario": "R$ 320,00",
+      "valor_total": "R$ 32.000,00",
+      "url_produto": "https://www.intelbras.com/pt-br/sensor-de-movimento-infravermelho-passivo-com-tripla-tecnologia-ivp-5311-mw-pet",
+      "url_datasheet": "https://backend.intelbras.com/sites/default/files/2023-08/Datasheet-IVP-5311-MW-PET_0.pdf",
+      "imagem": "imagens\\item_40.png"
+    },
+    {
+      "item": 41,
+      "marca": "Intelbras",
+      "modelo": "SIR 3000",
+      "titulo": "SIRENE COM FIO 120 dB",
+      "especificacoes": [
+        "Sirene Magnética Com 1 Tom 120dB",
+        "Feita Em Material ABS e Com Proteção UV",
+        "Base Móvel Para Fixação",
+        "Garantia: 12 meses"
+      ],
+      "inclusos": [],
+      "quantidade": "16",
+      "valor_unitario": "R$ 220,00",
+      "valor_total": "R$ 3.520,00",
+      "url_produto": "https://www.intelbras.com/pt-br/sirene-com-fio-9-a-15-vdc120-db-sir-3000",
+      "url_datasheet": "https://backend.intelbras.com/sites/default/files/2020-12/Datasheet_SIR_3000_01-20.pdf",
+      "imagem": "imagens\\item_41.png"
+    },
+    {
+      "item": 42,
+      "marca": "Intelbras",
+      "modelo": "INJETOR POE 200 AT",
+      "titulo": "INJETOR PoE",
+      "especificacoes": [
+        "Oferece Até 30Watts de Potência",
+        "Cabo Cat5e Ou Superior",
+        "Fornecimento de Energia Elétrica e Transferência de Dados Em Um Único Cabo de Rede.",
+        "Garantia: 12 meses"
+      ],
+      "inclusos": [],
+      "quantidade": "160",
+      "valor_unitario": "R$ 350,00",
+      "valor_total": "R$ 56.000,00",
+      "url_produto": "https://www.intelbras.com/pt-br/injetor-poe-200-at-injetor-poe-200-at",
+      "url_datasheet": "https://backend.intelbras.com/sites/default/files/2026-04/Datasheet%20-%20Injetor%20PoE%20200%20AT.pdf",
+      "imagem": "imagens\\item_42.png"
+    },
+    {
+      "item": 43,
+      "marca": "Intelbras",
+      "modelo": "MIC 3080",
+      "titulo": "MICROFONE PARA CFTV",
+      "especificacoes": [
+        "Área de Captura 80 Metros",
+        "Omnidirecional",
+        "Proteção Contra Surtos de Tensão",
+        "Instalação Interna",
+        "Garantia: 12 meses"
+      ],
+      "inclusos": [],
+      "quantidade": "20",
+      "valor_unitario": "R$ 250,00",
+      "valor_total": "R$ 5.000,00",
+      "url_produto": "https://www.intelbras.com/pt-br/microfone-mic-3080",
+      "url_datasheet": "https://backend.intelbras.com/sites/default/files/2020-01/Datasheet-MIC-3080-02.20.pdf",
+      "imagem": "imagens\\item_43.png"
+    }
+  ]
+}
